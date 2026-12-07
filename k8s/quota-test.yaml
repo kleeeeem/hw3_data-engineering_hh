@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: quota-rejected
+  namespace: lab5
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: hw5-skill-pairs:local
+      command:
+        - python
+        - -c
+        - print('quota test')
+      resources:
+        requests:
+          cpu: "7"
+          memory: 32Mi
+        limits:
+          cpu: "7"
+          memory: 64Mi
