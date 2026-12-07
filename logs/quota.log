@@ -1,0 +1,1 @@
+﻿Error from server (Forbidden): error when creating "k8s/quota-test.yaml": pods "quota-rejected" is forbidden: exceeded quota: lab5-quota, requested: requests.cpu=7, used: requests.cpu=100m, limited: requests.cpu=6
